@@ -1,6 +1,9 @@
-# Dane Durbin | IT & Homelab Portfolio
-Hi, I'm Dane. I'm a Senior End User Computing Analyst at a large healthcare organization with more than 8 years in enterprise support. I'm a campus lead and escalation point, and am currently supporting C-suite executives.
-I have a degree in Computer Information Systems (Information Security focus) and am currently holding several certifcations: CompTIA A+, Server+, Network+ and Security+, and AZ-900: Microsoft Certified Azure Fundamentals. My homelab is where I put that into practice by building, monitoring, breaking, and fixing my own infrastructure.
+# <div align="center"> Dane Durbin | IT & Homelab Portfolio
+
+
+### Hi, I'm Dane
+
+I am a Senior End User Computing Analyst at a large healthcare organization with more than 8 years in enterprise support. I'm a campus lead and escalation point, and am currently supporting C-suite executives. I have a degree in Computer Information Systems (Information Security focus) and am currently holding several certifications: CompTIA A+, Server+, Network+ and Security+, and AZ-900: Microsoft Certified Azure Fundamentals. My homelab is where I put that into practice by building, monitoring, breaking, and fixing my own infrastructure.
 
 ## About this repo
 #### This repo is my online portfolio and the home for my homelab documentation. It's here to show:
