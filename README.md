@@ -9,40 +9,15 @@ I have a degree in Computer Information Systems (Information Security focus) and
   - **How i think:** the tradeoffs behind my decisions, the problems I hit, and how I solved them
 
 ## The Homelab
-<table>
-  <tr>
-    <td>Area</td>
-    <td>''What's running''</td>
-  </tr>
-  <tr>
-    <td>Firewall and Routing</td>
-    <td>OPNsense on a dedicated mini PC</td>
-  </tr>
-  <tr>  
-    <td>Virtualization</td>
-    <td>Two-node Proxmox VE cluster with a QDevice for quorum</td>
-  </tr>
-  <tr>
-    <td>Security Monitoring</td>
-    <td>Suricata IDS on OPNsense, with alerts forwarded to a Wazuh SIEM; Wazuh agents on Windows, Linux, and the firewall</td>
-  </tr>
-  <tr>
-    <td>DNS</td>
-    <td>Pi-hole for filtering, with Unbound as a recursive, DNSSEC-validating resolver</td>
-  </tr>
-  <tr>
-    <td>Containers</td>
-    <td>Docker host managed with Portainer</td>
-  </tr>
-  <tr>
-    <td>Local AI</td>
-    <td>Ollama on a VM wiht GPU passthrough, with Open WebUI as the chat interface</td>
-  </tr>
-  <tr>
-    <td>Remote Access</td>
-    <td>Tailscale</td>
-  </tr>
-</table>
+| Area | What's running |
+| --- | --- |
+| **Firewall and Routing** | OPNsense on a dedicated mini PC |
+| **Virtualization** | Two-node Proxmox VE cluster with a QDevice for quorum |
+| **Security Monitoring** | Suricata IDS on OPNsense, with alerts forwarded to a Wazuh SIEM; Wazuh agents on Linux, Windows, and the firewall |
+| **DNS** | Pi-hole for filtering, with Unbound as a recursive, DNSSEC-validating resolver |
+| **Containers** | Docker host managed with Portainer |
+| **Local AI** | Ollama on a VM with GPU passthrough, with Open WebUI as the chat interface |
+| **Remote Access** | Tailscale |
 
 ## What's next
   - Roll out VLANs to seperate trusted, IoT, and guest devices
