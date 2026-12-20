@@ -9,7 +9,6 @@
 | Switch | TP-Link ES220GP | 16-port PoE+, 802.1Q |
 | Wireless | TP-Link Omada EAP AX3000 | WiFi 6, PoE+ from switch |
 
-Old hardware is kept intact and unplugged after each migration as a rollback option.
 
 ## Contents
 
