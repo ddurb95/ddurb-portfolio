@@ -12,7 +12,7 @@ Documentation and configuration for my home network and homelab: a segmented, mo
 - **Self-hosting** — run useful services locally, including local LLM inference
 - **Reproducibility** — documented well enough to rebuild from scratch
 
-## Architecture at a glance
+## Architecture Overview
 
 ```
                  Internet
@@ -44,7 +44,7 @@ Documentation and configuration for my home network and homelab: a segmented, mo
 
 DNS chain: `client → Pi-hole → Unbound (recursive, DNSSEC) → internet`, with `dd.internal` resolved by dnsmasq.
 
-## Repository layout
+## Repository  Layout
 
 | Path | Contents |
 |------|----------|
