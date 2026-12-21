@@ -4,7 +4,7 @@
 
 | Node | Hardware | Role |
 |------|----------|------|
-| DD-Proxmox | _fill in_ | Primary node; runs Proxmox Datacenter Manager and the Wazuh VM |
+| DD-Proxmox | Dell OptiPlex 3060 Micro | Primary node; runs Proxmox Datacenter Manager and the Wazuh VM |
 | DD-Proxmox-2 | 2× Xeon E5-2630 v4 (40 threads), EVGA GTX 1050 Ti | GPU node; boots via GRUB; runs the Ollama VM |
 | DD-Docker | Ubuntu (not PVE) | Corosync **QDevice** for two-node quorum |
 
