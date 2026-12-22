@@ -6,7 +6,7 @@
 I am a Senior End User Computing Analyst at a large healthcare organization with more than 8 years in enterprise support. I'm a campus lead and escalation point, and am currently supporting C-suite executives. I have a bachelor's degree in Computer Information Systems (w/ a focus in InfoSec) and am currently holding several certifications: CompTIA A+, Server+, Network+ and Security+, and AZ-900: Microsoft Certified Azure Fundamentals. My homelab is where I put that into practice by building, monitoring, breaking, and fixing my own infrastructure.
 
 ## About this Repo
-### This repo is a very recently deployment and will be a constant work in progress. Please be mindful that many areas are incomplete and lacking content. 
+### NOTE: This repo is a very recently deployment and will be a constant work in progress. Please be mindful that many areas are incomplete and lacking content. 
 #### This repo is my online portfolio and the home for my homelab documentation. It's here to show:
   - **What I've built:** the network, servers, and services I run at home
   - **How I built it:** setup guides and configuration notes
